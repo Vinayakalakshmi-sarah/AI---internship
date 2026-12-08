@@ -1,6 +1,4 @@
-
 students = []
-
 def add_student():
     name = input("Enter student name: ")
     marks = []
@@ -22,8 +20,7 @@ def add_student():
         grade = "D"
     else:
         grade = "Fail"
-
-    student = {"name": name,"total": total,"average": average,"percentage": percentage,"grade": grade}
+        student = {"name": name,"total": total,"average": average,"percentage": percentage,"grade": grade}
     students.append(student)
     print("Student added successfully!")
 
