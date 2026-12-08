@@ -3,9 +3,7 @@ students = []
 
 def add_student():
     name = input("Enter student name: ")
-
     marks = []
-
     for i in range(1, 6):
         mark = int(input("Enter subject " + str(i) + " marks: "))
         marks.append(mark)
@@ -25,18 +23,9 @@ def add_student():
     else:
         grade = "Fail"
 
-    student = {
-        "name": name,
-        "total": total,
-        "average": average,
-        "percentage": percentage,
-        "grade": grade
-    }
-
+    student = {"name": name,"total": total,"average": average,"percentage": percentage,"grade": grade}
     students.append(student)
-
     print("Student added successfully!")
-
 
 def display_students():
     if len(students) == 0:
@@ -48,7 +37,6 @@ def display_students():
             print("Average:", student["average"])
             print("Percentage:", student["percentage"], "%")
             print("Grade:", student["grade"])
-
 
 while True:
     print("\n--- Student Management System ---")
