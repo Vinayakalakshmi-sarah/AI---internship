@@ -9,6 +9,7 @@ This repository contains my tasks, assignments and documentation for the AI inte
 - **Day2_python/** - Python core activities and Student Record Management
 - **Day_3 AI and Data Analysis/** - AIML and Data Analysis practical assignment
 - **Day_4 ML basics/** - Machine Learning Basics and Iris Classification
+  **Day5_ML_Model_Evaluation/** - Comparative Machine Learning Model Evaluation  
 - **mini_project/** - Student Management Console Application
 
 ## Topics Covered
@@ -25,11 +26,15 @@ Difference Between AI, ML and Deep Learning, Supervised and Unsupervised Learnin
 ### Day 4 - Machine Learning Basics
 Machine Learning Models, Classification and Regression, Scikit-learn, Train-Test Split, Model Predictions, Accuracy and Model Evaluation.
 
+### Day 5 - Comparative ML Model Evaluation
+
+Decision Tree, K-Nearest Neighbours (KNN), Logistic Regression, Accuracy, Precision, Recall, F1-Score, Confusion Matrix and Model Comparison using the Iris Dataset.
+
 ## Practical Assignments
 - Student Management Console Application
 - Student Record Management
 - Student Performance Data Analysis using Pandas and Matplotlib.
 - Iris Flower Classification Model using Scikit-learn
-
+- Comparative Evaluation of Decision Tree, KNN and Logistic Regression Models
 
 
