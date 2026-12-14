@@ -30,11 +30,16 @@ Machine Learning Models, Classification and Regression, Scikit-learn, Train-Test
 
 Decision Tree, K-Nearest Neighbours (KNN), Logistic Regression, Accuracy, Precision, Recall, F1-Score, Confusion Matrix and Model Comparison using the Iris Dataset.
 
+### Day 6 - Regression-Based Predictive Modelling
+
+Regression in Machine Learning, Classification vs Regression, Linear Regression, Dependent and Independent Variables, Simple and Multiple Linear Regression, Regression Line and Overfitting.
+
 ## Practical Assignments
 - Student Management Console Application
 - Student Record Management
 - Student Performance Data Analysis using Pandas and Matplotlib.
 - Iris Flower Classification Model using Scikit-learn
 - Comparative Evaluation of Decision Tree, KNN and Logistic Regression Models
+- Diabetes Prediction using Linear Regression and Scikit-learn 
 
 
