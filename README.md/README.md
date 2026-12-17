@@ -1,4 +1,3 @@
-
 # AI Internship
 
 This repository contains my tasks, assignments and documentation for the AI internship.
@@ -9,7 +8,11 @@ This repository contains my tasks, assignments and documentation for the AI inte
 - **Day2_python/** - Python core activities and Student Record Management
 - **Day_3 AI and Data Analysis/** - AIML and Data Analysis practical assignment
 - **Day_4 ML basics/** - Machine Learning Basics and Iris Classification
-  **Day5_ML_Model_Evaluation/** - Comparative Machine Learning Model Evaluation  
+- **Day5_ML_Model_Evaluation/** - Comparative Machine Learning Model Evaluation
+- **Day6_Regression/** - Regression-Based Predictive Modelling
+- **Day7_Regression_Model_Comparison/** - Comparative Regression Model Evaluation
+- **Day8_Cross_Validation_Hyperparameter_Tuning/** - Cross-Validation and Hyperparameter Tuning
+- **Day9_Feature_Engineering/** - Feature Engineering and Machine Learning Pipeline
 - **mini_project/** - Student Management Console Application
 
 ## Topics Covered
@@ -27,19 +30,29 @@ Difference Between AI, ML and Deep Learning, Supervised and Unsupervised Learnin
 Machine Learning Models, Classification and Regression, Scikit-learn, Train-Test Split, Model Predictions, Accuracy and Model Evaluation.
 
 ### Day 5 - Comparative ML Model Evaluation
-
 Decision Tree, K-Nearest Neighbours (KNN), Logistic Regression, Accuracy, Precision, Recall, F1-Score, Confusion Matrix and Model Comparison using the Iris Dataset.
 
 ### Day 6 - Regression-Based Predictive Modelling
-
 Regression in Machine Learning, Classification vs Regression, Linear Regression, Dependent and Independent Variables, Simple and Multiple Linear Regression, Regression Line and Overfitting.
 
+### Day 7 - Comparative Regression Model Evaluation
+Linear Regression, Decision Tree Regression, Decision Tree Depths (2, 3, 5 and None), Training and Testing Performance, R² Score, Model Comparison and Overfitting Analysis using the Diabetes Dataset.
+
+### Day 8 - Cross-Validation and Hyperparameter Tuning
+Training, Validation and Testing Data, K-Fold Cross-Validation, KFold, cross_val_score, Linear Regression, Decision Tree Regression, GridSearchCV and Hyperparameter Tuning.
+
+### Day 9 - Feature Engineering and Machine Learning Pipeline
+Feature Engineering, Feature Transformation, Polynomial Features, Feature Scaling, StandardScaler, Regularisation, L1 and L2 Regularisation, Machine Learning Pipeline and Data Preprocessing.
+
 ## Practical Assignments
+
 - Student Management Console Application
 - Student Record Management
-- Student Performance Data Analysis using Pandas and Matplotlib.
+- Student Performance Data Analysis using Pandas and Matplotlib
 - Iris Flower Classification Model using Scikit-learn
 - Comparative Evaluation of Decision Tree, KNN and Logistic Regression Models
-- Diabetes Prediction using Linear Regression and Scikit-learn 
-
+- Diabetes Prediction using Linear Regression and Scikit-learn
+- Comparative Regression Model Evaluation using Linear Regression and Decision Tree Regression
+- Cross-Validation and Hyperparameter Tuning using the Diabetes Dataset
+- Feature Engineering, Feature Scaling and Machine Learning Pipeline using Scikit-learn
 
