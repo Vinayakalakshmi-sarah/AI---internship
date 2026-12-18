@@ -3,16 +3,18 @@
 This repository contains my tasks, assignments and documentation for the AI internship.
 
 ## Contents
+
 - **documentation/** - Topic and assignment documentation
 - **Day1_python_basics/** - Python practical assignments
 - **Day2_python/** - Python core activities and Student Record Management
-- **Day_3 AI and Data Analysis/** - AIML and Data Analysis practical assignment
+- **Day_3 AI and Data Analysis/** - AI and Data Analysis practical assignment
 - **Day_4 ML basics/** - Machine Learning Basics and Iris Classification
 - **Day5_ML_Model_Evaluation/** - Comparative Machine Learning Model Evaluation
 - **Day6_Regression/** - Regression-Based Predictive Modelling
-- **Day7_Regression_Model_Comparison/** - Comparative Regression Model Evaluation
-- **Day8_Cross_Validation_Hyperparameter_Tuning/** - Cross-Validation and Hyperparameter Tuning
-- **Day9_Feature_Engineering/** - Feature Engineering and Machine Learning Pipeline
+- **Day7_Comparative_Regression/** - Comparative Regression Model Evaluation
+- **Day8_Cross_Validation/** - Cross-Validation and Hyperparameter Tuning
+- **Day9_Feature_Engineering_Data_Preprocessing/** - Feature Engineering and Data Preprocessing
+- **Day_10_Wine_Classification/** - Wine Classification using Machine Learning
 - **mini_project/** - Student Management Console Application
 
 ## Topics Covered
@@ -41,8 +43,11 @@ Linear Regression, Decision Tree Regression, Decision Tree Depths (2, 3, 5 and N
 ### Day 8 - Cross-Validation and Hyperparameter Tuning
 Training, Validation and Testing Data, K-Fold Cross-Validation, KFold, cross_val_score, Linear Regression, Decision Tree Regression, GridSearchCV and Hyperparameter Tuning.
 
-### Day 9 - Feature Engineering and Machine Learning Pipeline
-Feature Engineering, Feature Transformation, Polynomial Features, Feature Scaling, StandardScaler, Regularisation, L1 and L2 Regularisation, Machine Learning Pipeline and Data Preprocessing.
+### Day 9 - Feature Engineering and Data Preprocessing
+Feature Engineering, Feature Transformation, Polynomial Features, Feature Scaling, StandardScaler, Regularisation, L1 and L2 Regularisation, Machine Learning Pipeline, Ridge Regression and GridSearchCV.
+
+### Day 10 - Wine Classification using Machine Learning
+Multiclass Classification, Wine Dataset, Logistic Regression, Decision Tree Classifier, Hyperparameter Tuning using GridSearchCV, Confusion Matrix, Classification Report, Accuracy, Precision, Recall, F1-Score and Model Comparison.
 
 ## Practical Assignments
 
@@ -55,4 +60,4 @@ Feature Engineering, Feature Transformation, Polynomial Features, Feature Scalin
 - Comparative Regression Model Evaluation using Linear Regression and Decision Tree Regression
 - Cross-Validation and Hyperparameter Tuning using the Diabetes Dataset
 - Feature Engineering, Feature Scaling and Machine Learning Pipeline using Scikit-learn
-
+- Wine Classification using Logistic Regression and Decision Tree Classifier
