@@ -15,6 +15,8 @@ This repository contains my tasks, assignments and documentation for the AI inte
 - **Day8_Cross_Validation/** - Cross-Validation and Hyperparameter Tuning
 - **Day9_Feature_Engineering_Data_Preprocessing/** - Feature Engineering and Data Preprocessing
 - **Day_10_Wine_Classification/** - Wine Classification using Machine Learning
+- **Day_11 random forest/** - Random Forest Classification and Hyperparameter Tuning
+- **Day_12 & 13_Customer_Churn_Prediction/** - Customer Churn Prediction using Classification Models
 - **mini_project/** - Student Management Console Application
 
 ## Topics Covered
@@ -49,6 +51,12 @@ Feature Engineering, Feature Transformation, Polynomial Features, Feature Scalin
 ### Day 10 - Wine Classification using Machine Learning
 Multiclass Classification, Wine Dataset, Logistic Regression, Decision Tree Classifier, Hyperparameter Tuning using GridSearchCV, Confusion Matrix, Classification Report, Accuracy, Precision, Recall, F1-Score and Model Comparison.
 
+### Day 11 - Random Forest Classification
+Random Forest Classifier, Ensemble Learning, Wine Dataset, Hyperparameter Tuning using GridSearchCV, Feature Importance, Model Evaluation and Model Comparison.
+
+### Day 12 & 13 - Customer Churn Prediction
+IBM Telco Customer Churn Dataset, Data Cleaning, Numerical and Categorical Features, Exploratory Data Analysis (EDA), Data Preprocessing, Logistic Regression, Decision Tree Classifier, Confusion Matrix, Accuracy, Precision, Recall, F1-Score and Model Comparison.
+
 ## Practical Assignments
 
 - Student Management Console Application
@@ -61,3 +69,5 @@ Multiclass Classification, Wine Dataset, Logistic Regression, Decision Tree Clas
 - Cross-Validation and Hyperparameter Tuning using the Diabetes Dataset
 - Feature Engineering, Feature Scaling and Machine Learning Pipeline using Scikit-learn
 - Wine Classification using Logistic Regression and Decision Tree Classifier
+- Random Forest Classification and Hyperparameter Tuning using the Wine Dataset
+- Customer Churn Prediction using Logistic Regression and Decision Tree Classifier
