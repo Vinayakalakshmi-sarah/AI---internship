@@ -17,6 +17,7 @@ This repository contains my tasks, assignments and documentation for the AI inte
 - **Day_10_Wine_Classification/** - Wine Classification using Machine Learning
 - **Day_11 random forest/** - Random Forest Classification and Hyperparameter Tuning
 - **Day_12 & 13_Customer_Churn_Prediction/** - Customer Churn Prediction using Classification Models
+- **Day_14_Customer_Churn_Model_Improvement/** - Customer Churn Model Improvement and Performance Evaluation
 - **mini_project/** - Student Management Console Application
 
 ## Topics Covered
@@ -57,6 +58,9 @@ Random Forest Classifier, Ensemble Learning, Wine Dataset, Hyperparameter Tuning
 ### Day 12 & 13 - Customer Churn Prediction
 IBM Telco Customer Churn Dataset, Data Cleaning, Numerical and Categorical Features, Exploratory Data Analysis (EDA), Data Preprocessing, Logistic Regression, Decision Tree Classifier, Confusion Matrix, Accuracy, Precision, Recall, F1-Score and Model Comparison.
 
+### Day 14 - Customer Churn Model Improvement
+Customer Churn Model Improvement, IBM Telco Customer Churn Dataset, Feature Engineering, Logistic Regression, Decision Tree Classifier, Model Training and Testing Accuracy, Precision, Recall, F1-Score, ROC-AUC Score, Feature Importance and Model Performance Comparison.
+
 ## Practical Assignments
 
 - Student Management Console Application
@@ -71,3 +75,4 @@ IBM Telco Customer Churn Dataset, Data Cleaning, Numerical and Categorical Featu
 - Wine Classification using Logistic Regression and Decision Tree Classifier
 - Random Forest Classification and Hyperparameter Tuning using the Wine Dataset
 - Customer Churn Prediction using Logistic Regression and Decision Tree Classifier
+- Customer Churn Model Improvement and Performance Comparison using Machine Learning Algorithms
